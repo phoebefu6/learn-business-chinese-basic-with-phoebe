@@ -50,7 +50,7 @@ on the page, as on the template.
 - Simplified characters; pinyin with tone marks. Word lists may show changed tones (bú shì,
   yídìng) and must say once that standard pinyin writes the original tone (GB/T 16159-2012).
 - NEVER an em dash or en dash. Hyphen only. No cross marks (✕ ✗ ×) as bullets or labels.
-- No meta text ("this course", "in this course"). Attribution "by Phoebe Fu". Never "draw".
+- No meta text ("this course", "in this course"). Attribution "by Phoebe Fu".
 - Lumen Logistics, 鲁门物流 (Lǔmén Wùliú, Lumen Logistics), its people and every scenario are
   constructed; say so once in a `.callout.example` or a covered row.
 - Etiquette and culture claims: only what the map supports (two-handed card exchange, surname +
